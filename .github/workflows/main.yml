@@ -1,0 +1,20 @@
+name: Test doc file Readme #ten qt
+
+on: 
+  push: 
+    branches: [ "main" ] #co code moi chay
+
+jobs:
+  test_doc_File:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Buoc 1 - XIN CHAO
+        run : echo "HELLO HUTECH"
+
+      - name: Buoc 2 - Tai code 
+        uses: actions/checkout@v6.0.2
+
+      - name: Buoc 3 - doc file
+        run: cat README.MD
+      
